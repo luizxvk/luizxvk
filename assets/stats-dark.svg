@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="176" viewBox="0 0 840 176" role="img" aria-label="GitHub activity for luizxvk">
+  <style>
+    .heading { font: 600 12px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; letter-spacing: 0.04em; text-transform: uppercase; fill: #8b949e; }
+    .meta { font: 400 11.5px ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; fill: #8b949e; }
+    .kpi { font: 600 22px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-variant-numeric: tabular-nums; fill: #f0f6fc; }
+    .caption { font: 400 11.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #8b949e; }
+    .label { font: 500 12px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #c9d1d9; }
+    .num-muted { font: 400 11.5px ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; font-variant-numeric: tabular-nums; fill: #8b949e; }
+  </style>
+
+  <!-- Left panel: Activity -->
+  <rect x="0.5" y="0.5" width="411" height="175" rx="8" fill="#0d1117" stroke="#30363d"/>
+  <text x="24" y="30" class="heading">Activity</text>
+  <text x="388" y="30" text-anchor="end" class="meta">@luizxvk</text>
+  <line x1="24" y1="44" x2="388" y2="44" stroke="#21262d" stroke-width="1"/>
+  
+    <g transform="translate(24, 84)">
+      <text x="0" y="0" class="kpi">14</text>
+      <text x="0" y="18" class="caption">Contributions (12m)</text>
+    </g>
+    <g transform="translate(214, 84)">
+      <text x="0" y="0" class="kpi">12</text>
+      <text x="0" y="18" class="caption">Public repositories</text>
+    </g>
+    <g transform="translate(24, 142)">
+      <text x="0" y="0" class="kpi">5</text>
+      <text x="0" y="18" class="caption">Total stars</text>
+    </g>
+    <g transform="translate(214, 142)">
+      <text x="0" y="0" class="kpi">2022</text>
+      <text x="0" y="18" class="caption">Member since</text>
+    </g>
+
+  <!-- Right panel: Languages -->
+  <rect x="428.5" y="0.5" width="411" height="175" rx="8" fill="#0d1117" stroke="#30363d"/>
+  <text x="452" y="30" class="heading">Languages</text>
+  <text x="816" y="30" text-anchor="end" class="meta">public repos</text>
+  <line x1="452" y1="44" x2="816" y2="44" stroke="#21262d" stroke-width="1"/>
+
+  <defs>
+    <clipPath id="lang-bar-clip">
+      <rect x="0" y="0" width="364" height="6" rx="3"/>
+    </clipPath>
+  </defs>
+  <g transform="translate(452, 64)">
+    <rect x="0" y="0" width="364" height="6" rx="3" fill="#21262d"/>
+    <g clip-path="url(#lang-bar-clip)">
+        <rect x="0.00" y="0" width="106.00" height="6" fill="#3572A5"/>
+        <rect x="106.00" y="0" width="90.97" height="6" fill="#f1e05a"/>
+        <rect x="196.97" y="0" width="87.63" height="6" fill="#e34c26"/>
+        <rect x="284.61" y="0" width="46.30" height="6" fill="#b07219"/>
+        <rect x="330.91" y="0" width="16.75" height="6" fill="#00B4AB"/>
+        <rect x="347.66" y="0" width="16.34" height="6" fill="#663399"/>
+    </g>
+  </g>
+  
+    <g transform="translate(452, 102)">
+      <circle cx="4" cy="-4" r="3.5" fill="#3572A5"/>
+      <text x="14" y="0" class="label">Python</text>
+      <text x="174" y="0" text-anchor="end" class="num-muted">29.1%</text>
+    </g>
+    <g transform="translate(640, 102)">
+      <circle cx="4" cy="-4" r="3.5" fill="#f1e05a"/>
+      <text x="14" y="0" class="label">JavaScript</text>
+      <text x="174" y="0" text-anchor="end" class="num-muted">25.0%</text>
+    </g>
+    <g transform="translate(452, 126)">
+      <circle cx="4" cy="-4" r="3.5" fill="#e34c26"/>
+      <text x="14" y="0" class="label">HTML</text>
+      <text x="174" y="0" text-anchor="end" class="num-muted">24.1%</text>
+    </g>
+    <g transform="translate(640, 126)">
+      <circle cx="4" cy="-4" r="3.5" fill="#b07219"/>
+      <text x="14" y="0" class="label">Java</text>
+      <text x="174" y="0" text-anchor="end" class="num-muted">12.7%</text>
+    </g>
+    <g transform="translate(452, 150)">
+      <circle cx="4" cy="-4" r="3.5" fill="#00B4AB"/>
+      <text x="14" y="0" class="label">Dart</text>
+      <text x="174" y="0" text-anchor="end" class="num-muted">4.6%</text>
+    </g>
+    <g transform="translate(640, 150)">
+      <circle cx="4" cy="-4" r="3.5" fill="#663399"/>
+      <text x="14" y="0" class="label">CSS</text>
+      <text x="174" y="0" text-anchor="end" class="num-muted">4.5%</text>
+    </g>
+</svg>

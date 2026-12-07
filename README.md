@@ -1,24 +1,34 @@
-<h1> Wassup! Luizzz!!!</h1>
-<div>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=luizxvk&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>
+## Luiz Guilherme
 
- </div>
+Software Engineer at **Avanade** — backend services, AWS infrastructure, and enterprise automation.  
+Based in Brazil · [Email](mailto:luizguilherme011@gmail.com) · [LinkedIn](https://linkedin.com/in/luizdiogogarcia)
 
-<div style="display: inline_block"><br>
-  <img align="right" alt="15K-Python" height="60" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img align="right" alt="15K-HTML" height="60" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="right" alt="15K-React" height="60" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-  <img align="right" alt="15K-Js" height="60" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg"
-</div>
+I work across Python and Java backends, cloud pipelines on AWS, and large-scale RPA systems (UiPath, Automation Anywhere, Blue Prism). Outside client work, I build desktop utilities and web tools in TypeScript and JavaScript.
 
-  <div>
-    <a href="mailto:luizguilherme011@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
+### Stack
 
-  </div>
+- **Languages** — Python, Java, TypeScript, JavaScript, C#
+- **Backend & Cloud** — Spring Boot, Node.js, React, AWS (Lambda, S3, EKS, DynamoDB), Kafka, Docker, Kubernetes
+- **Data** — PostgreSQL, DynamoDB, MongoDB, MySQL
+- **Automation** — UiPath, Automation Anywhere, Blue Prism, Power Automate
 
-  <div>
-  
-  </div>
+### Public Work
+
+| Repository | Summary |
+| :--- | :--- |
+| [`claude-tank`](https://github.com/luizxvk/claude-tank) | Windows desktop app for tracking Claude usage metrics |
+| [`dsu-python-aws`](https://github.com/luizxvk/dsu-python-aws) | Serverless CSV-to-PDF pipeline using Python, AWS Lambda, and S3 |
+| [`bate_ponto`](https://github.com/luizxvk/bate_ponto) | Process and time-tracking web application |
+| [`Loopi.io`](https://github.com/luizxvk/Loopi.io) | Open-source desktop music player built with Python and QML |
+
+### GitHub
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
+  <img alt="GitHub activity and top languages for luizxvk" src="./assets/stats-dark.svg" width="100%" />
+</picture>
+
  
 
 
