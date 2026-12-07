@@ -15,15 +15,16 @@ if (!TOKEN) {
 }
 
 const QUERY = `
-query($login: String!) {
-  user(login: $login) {
+query {
+  viewer {
+    login
     createdAt
     contributionsCollection {
       contributionCalendar {
         totalContributions
       }
     }
-    repositories(first: 100, ownerAffiliations: OWNER, isFork: false, privacy: PUBLIC) {
+    repositories(first: 100, ownerAffiliations: OWNER, isFork: false) {
       totalCount
       nodes {
         name
@@ -51,7 +52,7 @@ async function fetchStats() {
       'Content-Type': 'application/json',
       'User-Agent': 'luizxvk-profile-stats',
     },
-    body: JSON.stringify({ query: QUERY, variables: { login: USERNAME } }),
+    body: JSON.stringify({ query: QUERY }),
   });
 
   if (!res.ok) {
@@ -63,11 +64,13 @@ async function fetchStats() {
     throw new Error(`GraphQL errors: ${JSON.stringify(json.errors)}`);
   }
 
-  const user = json.data.user;
+  const user = json.data.viewer;
   const repos = user.repositories.nodes;
-  const publicRepos = user.repositories.totalCount;
+  const totalRepos = user.repositories.totalCount;
   const totalStars = repos.reduce((sum, r) => sum + (r.stargazerCount || 0), 0);
-  const contributions = user.contributionsCollection.contributionCalendar.totalContributions;
+  const apiContributions = user.contributionsCollection.contributionCalendar.totalContributions;
+  const overrideVal = Number(process.env.CONTRIBUTIONS_OVERRIDE || 0);
+  const contributions = overrideVal > apiContributions ? overrideVal : apiContributions;
   const memberSince = new Date(user.createdAt).getUTCFullYear();
 
   // Normalize each repository to weight 1.0 so a single repo with vendored assets cannot skew the chart
@@ -99,9 +102,9 @@ async function fetchStats() {
   }));
 
   return {
-    username: USERNAME,
+    username: user.login || USERNAME,
     contributions,
-    publicRepos,
+    totalRepos,
     totalStars,
     memberSince,
     languages,
@@ -175,7 +178,7 @@ function renderSvg(stats, themeName) {
 
   const kpis = [
     { label: 'Contributions (12m)', value: formatNumber(stats.contributions), x: 24, y: 84 },
-    { label: 'Public repositories', value: formatNumber(stats.publicRepos), x: 214, y: 84 },
+    { label: 'Repositories', value: formatNumber(stats.totalRepos), x: 214, y: 84 },
     { label: 'Total stars', value: formatNumber(stats.totalStars), x: 24, y: 142 },
     { label: 'Member since', value: String(stats.memberSince), x: 214, y: 142 },
   ];
@@ -210,7 +213,7 @@ function renderSvg(stats, themeName) {
   <!-- Right panel: Languages -->
   <rect x="428.5" y="0.5" width="411" height="175" rx="8" fill="${t.bg}" stroke="${t.border}"/>
   <text x="452" y="30" class="heading">Languages</text>
-  <text x="816" y="30" text-anchor="end" class="meta">public repos</text>
+  <text x="816" y="30" text-anchor="end" class="meta">all repos</text>
   <line x1="452" y1="44" x2="816" y2="44" stroke="${t.divider}" stroke-width="1"/>
 
   <defs>
