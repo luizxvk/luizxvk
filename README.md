@@ -1,16 +1,16 @@
 ## Luiz Guilherme
 
-Software Engineer at **Avanade** — backend services, AWS infrastructure, and enterprise automation.  
+Software Engineer at **Avanade**. Python, AI, cloud infrastructure, and enterprise automation.  
 Based in Brazil · [Email](mailto:luizguilherme011@gmail.com) · [LinkedIn](https://linkedin.com/in/luizdiogogarcia)
 
-I work across Python and Java backends, cloud pipelines on AWS, and large-scale RPA systems (UiPath, Automation Anywhere, Blue Prism). Outside client work, I build desktop utilities and web tools in TypeScript and JavaScript.
+I build Python backends, AI workflows, cloud pipelines on AWS, and enterprise RPA solutions (UiPath, Automation Anywhere, Blue Prism). Outside client work, I develop desktop utilities and web tools in TypeScript and JavaScript.
 
 ### Stack
 
-- **Languages** — Python, Java, TypeScript, JavaScript, C#
-- **Backend & Cloud** — Spring Boot, Node.js, React, AWS (Lambda, S3, EKS, DynamoDB), Kafka, Docker, Kubernetes
-- **Data** — PostgreSQL, DynamoDB, MongoDB, MySQL
-- **Automation** — UiPath, Automation Anywhere, Blue Prism, Power Automate
+- **Languages:** Python, TypeScript, JavaScript, C#
+- **AI & Automation:** LLM integrations, AI agents, UiPath, Automation Anywhere, Blue Prism, Power Automate
+- **Backend & Cloud:** Node.js, React, AWS (Lambda, S3, EKS, DynamoDB), Docker, Kubernetes
+- **Data:** PostgreSQL, DynamoDB, MongoDB, MySQL
 
 ### Public Work
 
@@ -28,6 +28,7 @@ I work across Python and Java backends, cloud pipelines on AWS, and large-scale 
   <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
   <img alt="GitHub activity and top languages for luizxvk" src="./assets/stats-dark.svg" width="100%" />
 </picture>
+
 
  
 
